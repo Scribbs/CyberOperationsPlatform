@@ -72,6 +72,14 @@ Primary sources: [GitGuardian, “Beyond ARTEX: 45 AI Pentesting Tools and How t
 
 - [Incalmo](https://github.com/cylabcyberautonomy/Incalmo), cylabcyberautonomy (Carnegie Mellon CyLab) — autonomous multi-host network red-teaming research platform.
 - [HackSynth](https://github.com/aielte-research/HackSynth), aielte-research — LLM agent and evaluation framework for autonomous pentesting.
+
+## Uncertain / not-found / namesakes
+
+- **ARTEX (official upstream):** [Autumn-27/ARTEX](https://github.com/Autumn-27/ARTEX) was taken down on 8 Oct 2026 and 404s. The live link above is the widely used BaaRai continuation (it carries the original commit history). Other public copies include [acheong08/artex](https://github.com/acheong08/artex) and [ijlalhaider313/ARTEX](https://github.com/ijlalhaider313/ARTEX). ThreatBook later described a closed-source Artex Pro.
+- **CyberStrikeAI (official upstream):** [AIPentest/CyberStrikeAI](https://github.com/AIPentest/CyberStrikeAI) and [Ed1s0nZ/CyberStrikeAI](https://github.com/Ed1s0nZ/CyberStrikeAI) 404 after ThreatBook removed the open-source project on 26 Nov 2026. [Sycun/CyberStrikeAI](https://github.com/Sycun/CyberStrikeAI) is the most-starred live community continuation found (not official). Do not confuse with [CyberStrikeus/CyberStrike](https://github.com/CyberStrikeus/CyberStrike), a separate TypeScript coding-agent harness that GitGuardian listed in the same “harnesses” family under the shorter name “CyberStrike.”
+- **echidna (namesake):** [Echidna-Pentest/Echidna](https://github.com/Echidna-Pentest/Echidna) is an older (2023) pentest collaboration/GUI tool, not a Mythic LLM agent. GitGuardian’s catalog row used that path, but its star count and 25 Aug 2026 last-push date match [0xrdi/echidna](https://github.com/0xrdi/echidna), whose README describes a virtual LLM operator for Mythic C2. The 0xrdi repo is the one that belongs in this list.
+- **Nebula / Sage / Ares / Apex:** other unrelated projects share these names. The links above are the security/AI-agent repos named in the GitGuardian catalog (berylliumsec/nebula, MythicAgents/sage, dreadnode/ares, pensarai/apex).
+
 - [hackingBuddyGPT](https://github.com/ipa-lab/hackingBuddyGPT), ipa-lab — configurable LLM security-testing agents. Site: https://hackingbuddy.ai/
 - [AutoPT](https://github.com/Dizzy-K/AutoPT), Dizzy-K — IEEE T-IFS research prototype on automated web pentesting.
 - [VulnBot](https://github.com/KHenryAegis/VulnBot), KHenryAegis — multi-agent collaborative autonomous pentest framework.
