@@ -1,6 +1,6 @@
 # CyberOperationsPlatform
 
-Beginning a project of consolidated Cyber Operations Platforms
+Beginning a project of consolidated AI Cyber Operations Platforms
 
 Below is a list of cureent links for related projects
 
